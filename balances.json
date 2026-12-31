@@ -1,8 +1,8 @@
 {
-  "timestamp_utc": "2026-12-31T08:42:03.324113Z",
+  "timestamp_utc": "2026-12-31T16:50:09.022110Z",
   "base_eth": 0.0,
   "base_rpc_used": "https://base-rpc.publicnode.com",
   "solana_sol": 0.0,
-  "bitcoin_btc": "error: HTTP Error 429: Too Many Requests",
+  "bitcoin_btc": 0.0,
   "stellar_balances": "unfunded (0 XLM - needs 1 XLM reserve activation)"
 }
